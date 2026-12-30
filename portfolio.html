@@ -1,0 +1,259 @@
+
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <!-- =========================================
+         META INFORMATION
+    ========================================== -->
+
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="theme-color" content="#20211F">
+
+    <meta
+        name="description"
+        content="captured.co — creative content, video production and digital marketing studio."
+    >
+
+    <!-- Page Title -->
+    <title>Our Portfolio | captured.co</title>
+
+
+    <!-- =========================================
+         GOOGLE FONTS
+    ========================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+
+    <!-- =========================================
+         CSS STYLESHEET
+    ========================================== -->
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <!-- =========================================
+         HEADER
+    ========================================== -->
+
+    <div id="site-header"></div>
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+
+    <main>
+
+
+        <!-- =========================================
+             PAGE HERO SECTION
+        ========================================== -->
+
+        <section class="page-hero">
+
+            <div class="container">
+
+                <span class="eyebrow">
+                    Selected work & creative experiments
+                </span>
+
+                <h1>
+                    Stories, frames<br>
+                    & <span class="gold">ideas in motion.</span>
+                </h1>
+
+                <p class="lead">
+                    A mixed collection of videos, photography and design.
+                    This gallery is designed to grow as new projects are added.
+                </p>
+
+
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             PORTFOLIO SECTION
+        ========================================== -->
+
+        <section class="section">
+
+            <div class="container">
+
+
+                <!-- =========================================
+                     PORTFOLIO FILTER BUTTONS
+                ========================================== -->
+
+                <div class="filter-row">
+
+                    <!-- All Projects -->
+
+                    <button
+                        class="filter-btn active"
+                        data-filter="all"
+                    >
+                        All Work
+                    </button>
+
+
+                    <!-- Video Projects -->
+
+                    <button
+                        class="filter-btn"
+                        data-filter="video"
+                    >
+                        Videos
+                    </button>
+
+
+                    <!-- Photography Projects -->
+
+                    <button
+                        class="filter-btn"
+                        data-filter="image"
+                    >
+                        Photography
+                    </button>
+
+
+                    <!-- Graphic Design Projects -->
+
+                    <button
+                        class="filter-btn"
+                        data-filter="design"
+                    >
+                        Graphic Design
+                    </button>
+
+                </div>
+
+
+                <!-- =========================================
+                     PORTFOLIO PROJECTS GRID
+                ========================================== -->
+
+                <div
+                    class="portfolio-grid"
+                    id="portfolio-grid"
+                ></div>
+
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             MEDIA MODAL
+        ========================================== -->
+
+        <div
+            class="modal"
+            id="media-modal"
+            aria-hidden="true"
+        >
+
+            <div class="modal-box">
+
+
+                <!-- Modal Close Button -->
+
+                <button
+                    class="modal-close"
+                    aria-label="Close"
+                >
+                    ×
+                </button>
+
+
+                <!-- Dynamic Media Content -->
+
+                <div id="media-content"></div>
+
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================================
+             CALL TO ACTION SECTION
+        ========================================== -->
+
+        <section class="cta-band">
+
+            <div class="container">
+
+                <span class="eyebrow">
+                    Your project could be next
+                </span>
+
+                <h2>
+                    Let's create work that speaks for itself.
+                </h2>
+
+                <a class="btn" href="contact.html">
+                    Work With Us ↗
+                </a>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <div id="site-footer"></div>
+
+
+    <!-- =========================================
+         JAVASCRIPT FILES
+    ========================================== -->
+
+    <script src="projects.js"></script>
+
+    <script src="app.js"></script>
+
+
+    <!-- =========================================
+         PORTFOLIO INITIALIZATION
+    ========================================== -->
+
+    <script>
+
+        document.addEventListener('DOMContentLoaded', () => {
+
+            initPortfolio();
+
+        });
+
+    </script>
+
+
+</body>
+
+</html>
